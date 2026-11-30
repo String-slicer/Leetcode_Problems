@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/String-slicer/Leetcode_Problems/tree/master/0322-coin-change) |
 | [1288-remove-covered-intervals](https://github.com/String-slicer/Leetcode_Problems/tree/master/1288-remove-covered-intervals) |
 | [1352-product-of-the-last-k-numbers](https://github.com/String-slicer/Leetcode_Problems/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/String-slicer/Leetcode_Problems/tree/master/1357-apply-discount-every-n-orders) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/String-slicer/Leetcode_Problems/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/String-slicer/Leetcode_Problems/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3364-minimum-positive-sum-subarray](https://github.com/String-slicer/Leetcode_Problems/tree/master/3364-minimum-positive-sum-subarray) |
@@ -95,8 +96,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/String-slicer/Leetcode_Problems/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/String-slicer/Leetcode_Problems/tree/master/1357-apply-discount-every-n-orders) |
 ## Data Stream
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/String-slicer/Leetcode_Problems/tree/master/1352-product-of-the-last-k-numbers) |
+## Hash Table
+|  |
+| ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/String-slicer/Leetcode_Problems/tree/master/1357-apply-discount-every-n-orders) |
 <!---LeetCode Topics End-->
