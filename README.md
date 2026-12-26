@@ -12,10 +12,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/String-slicer/Leetcode_Problems/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3364-minimum-positive-sum-subarray](https://github.com/String-slicer/Leetcode_Problems/tree/master/3364-minimum-positive-sum-subarray) |
 | [3693-climbing-stairs-ii](https://github.com/String-slicer/Leetcode_Problems/tree/master/3693-climbing-stairs-ii) |
+| [3842-toggle-light-bulbs](https://github.com/String-slicer/Leetcode_Problems/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
 | ------- |
 | [1288-remove-covered-intervals](https://github.com/String-slicer/Leetcode_Problems/tree/master/1288-remove-covered-intervals) |
+| [3842-toggle-light-bulbs](https://github.com/String-slicer/Leetcode_Problems/tree/master/3842-toggle-light-bulbs) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -76,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/String-slicer/Leetcode_Problems/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/String-slicer/Leetcode_Problems/tree/master/3842-toggle-light-bulbs) |
 ## Stack
 |  |
 | ------- |
@@ -105,4 +108,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1357-apply-discount-every-n-orders](https://github.com/String-slicer/Leetcode_Problems/tree/master/1357-apply-discount-every-n-orders) |
+| [3842-toggle-light-bulbs](https://github.com/String-slicer/Leetcode_Problems/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
